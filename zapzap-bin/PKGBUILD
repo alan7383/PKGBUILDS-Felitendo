@@ -3,8 +3,8 @@
 # https://github.com/Felitendo/PKGBUILDS
 
 pkgname=zapzap-bin
-pkgver=7.5.1
-pkgrel=2
+pkgver=7.5.2
+pkgrel=1
 pkgdesc="WhatsApp desktop client written in PyQt6 + PyQt6-WebEngine (upstream wheel)"
 arch=('any')
 url="https://github.com/rafatosta/zapzap"
@@ -18,7 +18,7 @@ conflicts=('zapzap')
 source=("zapzap-${pkgver}-py3-none-any.whl::${url}/releases/download/${pkgver}/zapzap-${pkgver}-py3-none-any.whl"
         "${pkgname}-${pkgver}-src.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz")
 noextract=("zapzap-${pkgver}-py3-none-any.whl")
-sha256sums=('47d48d8ba1a5dd84deee998df0d45fabf16987097146dabc10d93b1791175a20' '77c32df6245cb676cd42ea9db615881e7692ccdb6e3cf4a1f9b7fa354ab12065')
+sha256sums=('333d200e702df8291165849561189f8771cfbab1bd311a155a2d6939012a2412' '95235937f2cbaac2df9f29950f69c591ac49904bac9c89d506a38b6621b5a637')
 
 package() {
   local _entry _srctree="$srcdir/zapzap-${pkgver}"
